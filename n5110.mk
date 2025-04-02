@@ -20,8 +20,7 @@ DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay
 
 # RIL
 PRODUCT_PROPERTY_OVERRIDES += \
-    mobiledata.interfaces=wlan0 \
-    ro.radio.noril=yes
+    mobiledata.interfaces=wlan0
 
 # These are the hardware-specific features
 PRODUCT_COPY_FILES += \
